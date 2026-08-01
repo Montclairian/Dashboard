@@ -1,0 +1,29 @@
+.day-strip {
+  margin: 6px 0 22px;
+}
+
+.day-strip-track {
+  position: relative;
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  margin: 0 6px;
+}
+
+.day-strip-now {
+  position: absolute;
+  top: -4px;
+  transform: translateX(-50%);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--amber);
+  box-shadow: 0 0 0 4px rgba(232, 163, 61, 0.18);
+}
+
+.day-strip-caption {
+  text-align: center;
+  font-size: 10.5px;
+  color: var(--text-muted);
+  margin-top: 14px;
+}
